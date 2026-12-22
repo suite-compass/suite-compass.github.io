@@ -1,6 +1,6 @@
 # Com'Pass
 
-[Com'Pass](https://julienverstraet.github.io/) réunit trois outils et deux jeux
+[Com'Pass](https://suite-compass.github.io/) réunit trois outils et deux jeux
 gratuits. Un navigateur suffit, sans compte ni installation.
 
 > on se comprend
@@ -14,34 +14,34 @@ ordre, en une colonne.
 
 ### Les outils
 
-**[Com'On](https://julienverstraet.github.io/comon/)** permet de parler avec
+**[Com'On](https://suite-compass.github.io/comon/)** permet de parler avec
 des pictogrammes ou des photos. L'application lit le message à voix haute.
-([dépôt](https://github.com/julienverstraet/comon))
+([dépôt](https://github.com/suite-compass/comon))
 
-**[Pictool](https://julienverstraet.github.io/pictool/)** permet de créer et
+**[Pictool](https://suite-compass.github.io/pictool/)** permet de créer et
 d'imprimer des séquentiels, des cartes à découper, des tableaux de langage
 assisté, des plannings et des calendriers avec des pictogrammes ARASAAC ou
 des photos. Les supports s'exportent en PDF au format A4 ou A3.
-([dépôt](https://github.com/julienverstraet/pictool))
+([dépôt](https://github.com/suite-compass/pictool))
 
-**[Time'On](https://julienverstraet.github.io/timeon/)** montre le temps qui
+**[Time'On](https://suite-compass.github.io/timeon/)** montre le temps qui
 reste, l'activité suivante et le déroulement de la journée.
-([dépôt](https://github.com/julienverstraet/timeon))
+([dépôt](https://github.com/suite-compass/timeon))
 
 ### Les jeux
 
 Chacun joue à son rythme, sans score ni limite de temps.
 
-**[Calm'On](https://julienverstraet.github.io/calmon/)** propose cinq jeux à
+**[Calm'On](https://suite-compass.github.io/calmon/)** propose cinq jeux à
 toucher. On peut notamment faire couler du sable, éclater des bulles ou mélanger
-des couleurs. ([dépôt](https://github.com/julienverstraet/calmon))
+des couleurs. ([dépôt](https://github.com/suite-compass/calmon))
 
-**[Fun'On](https://julienverstraet.github.io/funon/)** réunit quatre jeux.
+**[Fun'On](https://suite-compass.github.io/funon/)** réunit quatre jeux.
 Dessin propose des feuilles libres, des coloriages et des tracés. Paires fait
 retrouver des images identiques, en paires, au loto ou parmi beaucoup d'autres,
 avec des pictogrammes ARASAAC ou des photos. Briques permet de construire, et
 Métro de conduire une rame ou de la laisser avancer.
-([dépôt](https://github.com/julienverstraet/funon))
+([dépôt](https://github.com/suite-compass/funon))
 
 ## Les deux volets et la fenêtre À propos
 
@@ -82,7 +82,7 @@ et évite le zoom accidentel par double appui.
 
 ## Mise en ligne
 
-Le dépôt s'appelle `julienverstraet.github.io`, donc GitHub Pages le publie
+Le dépôt s'appelle `suite-compass.github.io`, donc GitHub Pages le publie
 automatiquement à la racine du domaine depuis la branche `main`. Un `git push`
 suffit ; la mise à jour est visible au bout d'une minute environ.
 
