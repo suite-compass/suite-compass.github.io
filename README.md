@@ -1,16 +1,16 @@
 # Com'Pass
 
-[Com'Pass](https://suite-compass.github.io/) réunit trois outils et deux jeux
+[Com'Pass](https://suite-compass.github.io/) réunit quatre outils et deux jeux
 gratuits. Un navigateur suffit, sans compte ni installation.
 
 > on se comprend
 
-## Les cinq applications
+## Les six applications
 
 Chaque carte est un lien unique. Le logo, le nom et une action courte permettent
-de choisir une application. Sur ordinateur, les trois outils sont alignés
-au-dessus des deux jeux. Sur téléphone, les cinq cartes se suivent dans le même
-ordre, en une colonne.
+de choisir une application. La taille des cartes suit trois niveaux : Com'On en
+grand, puis Pictool, Time'On et Read'On, puis les deux jeux, plus discrets. Sur
+téléphone, les six cartes se suivent dans le même ordre, en une colonne.
 
 ### Les outils
 
@@ -27,6 +27,11 @@ des photos. Les supports s'exportent en PDF au format A4 ou A3.
 **[Time'On](https://suite-compass.github.io/timeon/)** montre le temps qui
 reste, l'activité suivante et le déroulement de la journée.
 ([dépôt](https://github.com/suite-compass/timeon))
+
+**[Read'On](https://suite-compass.github.io/readon/)** permet de lire et de
+compter avec des images. Quatre petits jeux reprennent les mots du quotidien, à
+quatre niveaux choisis librement, et chacun peut ajouter ses propres mots.
+([dépôt](https://github.com/suite-compass/readon))
 
 ### Les jeux
 
@@ -60,7 +65,7 @@ public de la suite et les crédits.
 | Fichier | Rôle |
 |---|---|
 | `index.html` | La page : contenu, styles propres à l'accueil et script. **Aucune dépendance externe.** |
-| `suite.css` | Le logo, la barre et la fenêtre À propos, communs aux six dépôts de la suite. Une modification se recopie dans les cinq autres. |
+| `suite.css` | Le logo, la barre et la fenêtre À propos, communs aux sept dépôts de la suite. Une modification se recopie dans les six autres. |
 | `compass-logo.svg` | La marque Com'Pass, en fichier autonome. La page embarque la même image en SVG en ligne, pour l'en-tête et le favicon. |
 
 Le dépôt ne contient que ce qui est publié : les brouillons et les documents de
@@ -75,7 +80,7 @@ La page suit le thème du système jusqu'à ce qu'on choisisse le thème clair
 ou sombre. Le navigateur mémorise ce choix sous la clé `theme`.
 
 Les cartes sont des liens HTML et les volets utilisent `details` et `summary`.
-La touche Tab parcourt les boutons de l'en-tête, les cinq applications puis les
+La touche Tab parcourt les boutons de l'en-tête, les six applications puis les
 volets. Entrée ouvre un lien. Entrée ou Espace ouvre et referme un volet.
 Sur écran tactile, `touch-action: manipulation` conserve le zoom à deux doigts
 et évite le zoom accidentel par double appui.
@@ -105,7 +110,7 @@ redistribuer, sans rien demander ni rien devoir ; en contrepartie il est fourni
 sans garantie.
 
 Com'Pass n'affiche aucun pictogramme : c'est une page de présentation. Ceux
-qu'utilisent Pictool, Com'On, Time'On et le jeu Paires de Fun'On proviennent
+qu'utilisent Pictool, Com'On, Time'On, Read'On et le jeu Paires de Fun'On proviennent
 d'ARASAAC et restent sous CC BY-NC-SA, comme indiqué dans les crédits
 ci-dessus. Calm'On et les autres jeux de Fun'On n'en emploient aucun : tout y
 est dessiné par le code.
