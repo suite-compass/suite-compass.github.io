@@ -1,16 +1,18 @@
 # Com'Pass
 
-[Com'Pass](https://suite-compass.github.io/) réunit quatre outils et deux jeux
+[Com'Pass](https://suite-compass.github.io/) réunit cinq outils et deux jeux
 gratuits. Un navigateur suffit, sans compte ni installation.
 
 > on se comprend
 
-## Les six applications
+## Les sept applications
 
 Chaque carte est un lien unique. Le logo, le nom et une action courte permettent
 de choisir une application. La taille des cartes suit trois niveaux : Com'On en
-grand, puis Pictool, Time'On et Read'On, puis les deux jeux, plus discrets. Sur
-téléphone, les six cartes se suivent dans le même ordre, en une colonne.
+grand, puis Meet'On, Pictool, Read'On et Time'On, puis les deux jeux, plus discrets.
+Sur chaque ligne, les applications sont rangées par ordre alphabétique. Les quatre
+outils tiennent sur une ligne, ou sur deux lignes de deux quand la place manque. Sur
+téléphone, les sept cartes se suivent dans le même ordre, en une colonne.
 
 ### Les outils
 
@@ -18,20 +20,27 @@ téléphone, les six cartes se suivent dans le même ordre, en une colonne.
 des pictogrammes ou des photos. L'application lit le message à voix haute.
 ([dépôt](https://github.com/suite-compass/comon))
 
+**[Meet'On](https://suite-compass.github.io/meeton/)** aide à mieux se comprendre au
+quotidien, avec des scènes dessinées. Dans Scènes, on choisit quoi faire et on voit
+la suite. Dans Histoires, on remet les cartes dans l'ordre. Dans Indices, on cherche
+ce qu'un signe peut vouloir dire. Il y a quatre niveaux, et chacun peut créer ses
+propres scènes et histoires.
+([dépôt](https://github.com/suite-compass/meeton))
+
 **[Pictool](https://suite-compass.github.io/pictool/)** permet de créer et
 d'imprimer des séquentiels, des cartes à découper, des tableaux de langage
 assisté, des plannings et des calendriers avec des pictogrammes ARASAAC ou
 des photos. Les supports s'exportent en PDF au format A4 ou A3.
 ([dépôt](https://github.com/suite-compass/pictool))
 
-**[Time'On](https://suite-compass.github.io/timeon/)** montre le temps qui
-reste, l'activité suivante et le déroulement de la journée.
-([dépôt](https://github.com/suite-compass/timeon))
-
 **[Read'On](https://suite-compass.github.io/readon/)** permet de lire et de
 compter avec des images. Quatre petits jeux reprennent les mots du quotidien, à
 quatre niveaux choisis librement, et chacun peut ajouter ses propres mots.
 ([dépôt](https://github.com/suite-compass/readon))
+
+**[Time'On](https://suite-compass.github.io/timeon/)** montre le temps qui
+reste, l'activité suivante et le déroulement de la journée.
+([dépôt](https://github.com/suite-compass/timeon))
 
 ### Les jeux
 
@@ -65,7 +74,7 @@ public de la suite et les crédits.
 | Fichier | Rôle |
 |---|---|
 | `index.html` | La page : contenu, styles propres à l'accueil et script. **Aucune dépendance externe.** |
-| `suite.css` | Le logo, la barre et la fenêtre À propos, communs aux sept dépôts de la suite. Une modification se recopie dans les six autres. |
+| `suite.css` | Le logo, la barre et la fenêtre À propos, communs aux huit dépôts de la suite. Une modification se recopie dans les sept autres. |
 | `compass-logo.svg` | La marque Com'Pass, en fichier autonome. La page embarque la même image en SVG en ligne, pour l'en-tête et le favicon. |
 
 Le dépôt ne contient que ce qui est publié : les brouillons et les documents de
@@ -80,7 +89,7 @@ La page suit le thème du système jusqu'à ce qu'on choisisse le thème clair
 ou sombre. Le navigateur mémorise ce choix sous la clé `theme`.
 
 Les cartes sont des liens HTML et les volets utilisent `details` et `summary`.
-La touche Tab parcourt les boutons de l'en-tête, les six applications puis les
+La touche Tab parcourt les boutons de l'en-tête, les sept applications puis les
 volets. Entrée ouvre un lien. Entrée ou Espace ouvre et referme un volet.
 Sur écran tactile, `touch-action: manipulation` conserve le zoom à deux doigts
 et évite le zoom accidentel par double appui.
@@ -110,7 +119,7 @@ redistribuer, sans rien demander ni rien devoir ; en contrepartie il est fourni
 sans garantie.
 
 Com'Pass n'affiche aucun pictogramme : c'est une page de présentation. Ceux
-qu'utilisent Pictool, Com'On, Time'On, Read'On et le jeu Paires de Fun'On proviennent
-d'ARASAAC et restent sous CC BY-NC-SA, comme indiqué dans les crédits
-ci-dessus. Calm'On et les autres jeux de Fun'On n'en emploient aucun : tout y
-est dessiné par le code.
+qu'utilisent Pictool, Com'On, Time'On, Read'On, Meet'On et le jeu Paires de Fun'On
+proviennent d'ARASAAC et restent sous CC BY-NC-SA, comme indiqué dans les crédits
+ci-dessus. Calm'On, les autres jeux de Fun'On et les scènes de Meet'On n'en emploient
+aucun : tout y est dessiné par le code.

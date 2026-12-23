@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1D2733">
-<meta name="description" content="Com'Pass réunit six applications gratuites pour parler avec des images, créer des supports visuels, suivre le temps, lire, compter et jouer. Sans compte ni installation.">
+<meta name="description" content="Com'Pass réunit sept applications gratuites pour parler avec des images, mieux se comprendre, créer des supports visuels, lire, compter, suivre le temps et jouer. Sans compte ni installation.">
 <title>Com'Pass</title>
 <!-- Le logo Com'Pass dans l'onglet : un SVG en ligne, donc aucun fichier à charger
      et un rendu net à toutes les tailles. Il fonctionne aussi au double-clic, en
@@ -21,6 +21,7 @@
   --encre: #F2F6FA;
   --encre-doux: #B5C6D9;
   --comon: #8FE5B4;
+  --meeton: #EDB0F7;
   --pictool: #FFC56B;
   --timeon: #C4B6FF;
   --readon: #FFD36B;
@@ -39,6 +40,7 @@
   --encre: #16202B;
   --encre-doux: #51637A;
   --comon: #116B41;
+  --meeton: #7D2590;
   --pictool: #955000;
   --timeon: #5B3FC4;
   --readon: #7A4E00;
@@ -101,6 +103,7 @@ h1 { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
 .chapo { color: var(--encre-doux); margin: 8px 0 24px; text-wrap: balance; }
 .grille { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .app-comon { --accent: var(--comon); }
+.app-meeton { --accent: var(--meeton); }
 .app-pictool { --accent: var(--pictool); }
 .app-timeon { --accent: var(--timeon); }
 .app-readon { --accent: var(--readon); }
@@ -130,7 +133,7 @@ h1 { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
   flex: none;
   margin: 0 4px 0 auto;
 }
-/* Trois niveaux : Com'On en vedette, les trois autres applications, puis les jeux. */
+/* Trois niveaux : Com'On en vedette, les quatre outils, puis les jeux. */
 .vedette {
   position: relative;
   gap: 32px;
@@ -153,12 +156,16 @@ h1 { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
 .jeux .app { padding: 12px 18px; gap: 14px; font-size: .9375rem; border-radius: 14px; background: transparent; box-shadow: none; }
 .jeux .app-logo { width: 44px; }
 .jeux .nom { font-size: 1.1875rem; margin-bottom: 2px; }
-@media (min-width: 48rem) {
+@media (min-width: 48rem) and (min-height: 30.001rem) {
   .outils .app { position: relative; flex-direction: column; padding: 28px 16px; }
   .outils .app-logo { width: 72px; }
   .outils .nom { font-size: 1.75rem; margin-bottom: 6px; }
   .outils .app::after { position: absolute; top: 24px; right: 22px; }
 }
+/* Les quatre outils : une ligne quand la place suffit, sinon deux lignes de deux.
+   L'ordre alphabétique se lit donc ligne par ligne. */
+.outils { grid-template-columns: repeat(4, minmax(0, 1fr)); text-wrap: balance; }
+@media (max-width: 59.999rem), (max-height: 30rem) { .outils { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Téléphone couché : les autres applications restent visibles sous Com'On. */
 @media (min-width: 48rem) and (max-height: 30rem) {
   main { padding-top: 14px; }
@@ -166,6 +173,10 @@ h1 { font-size: clamp(1.65rem, 3.2vw, 2.25rem); }
   .vedette { padding: 14px 28px; }
   .vedette .app-logo { width: 72px; }
   .vedette .nom { font-size: 2.125rem; margin-bottom: 0; }
+  .outils { text-align: left; gap: 10px; }
+  .outils .app { padding: 10px 18px; }
+  .outils .app-logo { width: 48px; }
+  .outils .nom { font-size: 1.375rem; margin-bottom: 2px; }
 }
 .app:focus-visible { outline-color: var(--accent); }
 @media (hover: hover) {
@@ -227,7 +238,7 @@ summary:focus-visible { outline-offset: -2px; }
 <body>
 <dialog class="suite-dialog" id="suite-about" aria-labelledby="suite-title">
   <div class="suite-heading"><svg class="app-logo" aria-hidden="true" viewBox="0 0 32 32" focusable="false"><defs><linearGradient id="about-g-compass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A73A64"/><stop offset=".5" stop-color="#6B4FD0"/><stop offset="1" stop-color="#52C6EA"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#about-g-compass)"/><path d="M11.5 22.3 L9 28.8 L16.3 23.4 Z" fill="#fff"/><circle cx="16" cy="14.8" r="9.3" fill="#fff"/><path d="M20.24 10.56 L17.48 16.28 L14.52 13.32 Z" fill="#ED8B00"/><path d="M11.76 19.04 L17.48 16.28 L14.52 13.32 Z" fill="#1C9C4D"/></svg><h2 id="suite-title">Com’Pass</h2><button class="suite-close" type="button" aria-label="Fermer" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
-  <p>Com’Pass réunit six applications gratuites pour les personnes accompagnées, leurs proches et les professionnels. Elles fonctionnent dans un navigateur, sans compte ni installation.</p>
+  <p>Com’Pass réunit sept applications gratuites pour les personnes accompagnées, leurs proches et les professionnels. Elles fonctionnent dans un navigateur, sans compte ni installation.</p>
   <p>Pictogrammes de Sergio Palao pour <a href="https://arasaac.org/">ARASAAC</a>, propriété du gouvernement d’Aragon, sous licence CC BY-NC-SA.</p>
   <p>Conçu par Julien, éducateur spécialisé, avec l’assistance de Claude (Anthropic) et de ChatGPT (OpenAI).</p>
 </dialog>
@@ -263,8 +274,8 @@ summary:focus-visible { outline-offset: -2px; }
 
 <main class="contenu">
   <h1>Que veux-tu faire ?</h1>
-  <p class="chapo">Six applications gratuites, sans compte ni installation.</p>
-  <nav aria-label="Les six applications">
+  <p class="chapo">Sept applications gratuites, sans compte ni installation.</p>
+  <nav aria-label="Les sept applications">
     <a class="app vedette app-comon" href="https://suite-compass.github.io/comon/">
       <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
         <defs>
@@ -285,6 +296,24 @@ summary:focus-visible { outline-offset: -2px; }
       <span><span class="nom">Com'On</span> Parler avec des images</span>
     </a>
     <div class="grille outils">
+      <a class="app app-meeton" href="https://suite-compass.github.io/meeton/">
+        <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="g-meeton-carte" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7A2E8E"/>
+              <stop offset="1" stop-color="#E39BEF"/>
+            </linearGradient>
+          </defs>
+          <g id="logo-meeton">
+            <rect width="32" height="32" rx="9" fill="url(#g-meeton-carte)"/>
+            <circle cx="10" cy="17" r="3.7" fill="#fff"/>
+            <circle cx="22" cy="17" r="3.7" fill="#fff"/>
+            <path d="M4 27.5a6 6 0 0 1 12 0zM16 27.5a6 6 0 0 1 12 0z" fill="#fff"/>
+            <path d="M11 4.5h10A2.5 2.5 0 0 1 23.5 7v1.5A2.5 2.5 0 0 1 21 11h-3.2L16 13.2 14.2 11H11A2.5 2.5 0 0 1 8.5 8.5V7A2.5 2.5 0 0 1 11 4.5z" fill="#fff"/>
+          </g>
+        </svg>
+        <span><span class="nom">Meet'On</span> Mieux se comprendre au quotidien</span>
+      </a>
       <a class="app app-pictool" href="https://suite-compass.github.io/pictool/">
         <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
           <defs>
@@ -300,22 +329,6 @@ summary:focus-visible { outline-offset: -2px; }
           </g>
         </svg>
         <span><span class="nom">Pictool</span> Créer un support visuel</span>
-      </a>
-      <a class="app app-timeon" href="https://suite-compass.github.io/timeon/">
-        <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <defs>
-            <linearGradient id="g-timeon-carte" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#6B4FD0"/>
-              <stop offset="1" stop-color="#52C6EA"/>
-            </linearGradient>
-          </defs>
-          <g id="logo-timeon">
-            <rect width="32" height="32" rx="9" fill="url(#g-timeon-carte)"/>
-            <circle cx="16" cy="16" r="9.3" fill="#fff"/>
-            <path d="M16 16 L16 6.7 A9.3 9.3 0 1 1 7.95 20.65 Z" fill="#6B4FD0"/>
-          </g>
-        </svg>
-        <span><span class="nom">Time'On</span> Voir le temps qui reste</span>
       </a>
       <a class="app app-readon" href="https://suite-compass.github.io/readon/">
         <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
@@ -335,6 +348,22 @@ summary:focus-visible { outline-offset: -2px; }
           </g>
         </svg>
         <span><span class="nom">Read'On</span> Lire et compter avec des images</span>
+      </a>
+      <a class="app app-timeon" href="https://suite-compass.github.io/timeon/">
+        <svg class="app-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="g-timeon-carte" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#6B4FD0"/>
+              <stop offset="1" stop-color="#52C6EA"/>
+            </linearGradient>
+          </defs>
+          <g id="logo-timeon">
+            <rect width="32" height="32" rx="9" fill="url(#g-timeon-carte)"/>
+            <circle cx="16" cy="16" r="9.3" fill="#fff"/>
+            <path d="M16 16 L16 6.7 A9.3 9.3 0 1 1 7.95 20.65 Z" fill="#6B4FD0"/>
+          </g>
+        </svg>
+        <span><span class="nom">Time'On</span> Voir le temps qui reste</span>
       </a>
     </div>
 
@@ -389,7 +418,7 @@ summary:focus-visible { outline-offset: -2px; }
   <details class="infos">
     <summary>Vie privée</summary>
     <p><b>Recherche de pictogrammes.</b> ARASAAC reçoit les mots recherchés et les demandes de pictogrammes. Évite de saisir des noms ou des adresses.</p>
-    <p><b>Lecture à voix haute.</b> Com'On privilégie les voix de ton appareil. Une autre voix demande ton accord et peut transmettre les textes à son fournisseur. Read'On utilise seulement les voix de ton appareil.</p>
+    <p><b>Lecture à voix haute.</b> Com'On privilégie les voix de ton appareil. Une autre voix demande ton accord et peut transmettre les textes à son fournisseur. Read'On et Meet'On utilisent seulement les voix de ton appareil.</p>
     <p><b>Photos.</b> Elles restent dans le navigateur et peuvent figurer dans les fichiers enregistrés. Demande l’accord de la personne et vérifie qui peut retrouver tes supports sur un appareil partagé.</p>
     <p><b>Hébergement.</b> GitHub Pages journalise les adresses IP des visiteurs pour la sécurité du site.</p>
   </details>
