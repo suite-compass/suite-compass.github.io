@@ -50,11 +50,13 @@ Chacun joue à son rythme, sans score ni limite de temps.
 toucher. On peut notamment faire couler du sable, éclater des bulles ou mélanger
 des couleurs. ([dépôt](https://github.com/suite-compass/calmon))
 
-**[Fun'On](https://suite-compass.github.io/funon/)** réunit quatre jeux.
-Dessin propose des feuilles libres, des coloriages et des tracés. Paires fait
-retrouver des images identiques, en paires, au loto ou parmi beaucoup d'autres,
-avec des pictogrammes ARASAAC ou des photos. Briques permet de construire, et
-Métro de conduire une rame ou de la laisser avancer.
+**[Fun'On](https://suite-compass.github.io/funon/)** réunit cinq jeux.
+Briques permet de construire. Dessin propose des feuilles libres, des coloriages
+et des tracés. Échelles est le jeu des serpents et des échelles, seul ou jusqu'à
+quatre, pour jouer ensemble et attendre son tour. Métro permet de conduire une
+rame ou de la laisser avancer. Paires fait retrouver des images identiques, en
+paires, au loto ou parmi beaucoup d'autres, avec des pictogrammes ARASAAC ou des
+photos.
 ([dépôt](https://github.com/suite-compass/funon))
 
 ## Les deux volets et la fenêtre À propos
